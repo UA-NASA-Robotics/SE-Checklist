@@ -1,0 +1,40 @@
+# Phase Pre-A Checklist
+
+Use this checklist at the end of concept studies to decide whether the Lunabotics team is ready to enter Phase A style concept and technology development.
+
+Each deliverable below links to its working template in `Phase Deliverables/Pre-A/` and its filled example in `Phase Deliverables Examples/Pre-A/`.
+
+## Definition of done for Pre-A
+- The whole team agrees on the mission need, competition success criteria, and one or more credible robot concepts.
+- The team has enough evidence to justify one preferred concept and enough fallback thinking to handle descopes and immature technologies.
+- The package is reviewable in a Mission Concept Review equivalent, even if the review is informal.
+
+## Team-wide checklist
+| Check | Deliverable | What must exist by the end of Pre-A | Whole-team lead now | Likely later IPT owner | Template | Example |
+| --- | --- | --- | --- | --- | --- | --- |
+| [ ] | [Stakeholder Expectations and MOEs](../Phase%20Deliverables/Pre-A/Stakeholder%20Expectations%20and%20MOEs%20Template.md) | Need, goals, objectives, stakeholders, mission success criteria, assumptions, and commitments are baselined | Whole team led by Systems and PM | Systems and PM with all IPT leads | [Open template](../Phase%20Deliverables/Pre-A/Stakeholder%20Expectations%20and%20MOEs%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Stakeholder%20Expectations%20and%20MOEs%20Template.md) |
+| [ ] | [Preliminary Requirements Set](../Phase%20Deliverables/Pre-A/Preliminary%20Requirements%20Template.md) | Draft top-level requirements and interfaces exist, with rationale and verification ideas | Whole team led by Systems and PM | Systems and PM | [Open template](../Phase%20Deliverables/Pre-A/Preliminary%20Requirements%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Preliminary%20Requirements%20Template.md) |
+| [ ] | [Concept of Operations](../Phase%20Deliverables/Pre-A/Concept%20of%20Operations%20Template.md) | Nominal and off-nominal competition scenarios, operators, modes, and support strategies are documented | Whole team | Systems and PM plus Test, Operations, and Safety | [Open template](../Phase%20Deliverables/Pre-A/Concept%20of%20Operations%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Concept%20of%20Operations%20Template.md) |
+| [ ] | [Analysis of Alternatives](../Phase%20Deliverables/Pre-A/Analysis%20of%20Alternatives%20Template.md) | Major concept options were compared against clear criteria, with one recommended path and archived assumptions | Whole team | Systems and PM with affected IPTs | [Open template](../Phase%20Deliverables/Pre-A/Analysis%20of%20Alternatives%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Analysis%20of%20Alternatives%20Template.md) |
+| [ ] | [Risk Classification](../Phase%20Deliverables/Pre-A/Risk%20Classification%20Template.md) | The team has defined its project criticality, safety posture, and tailoring level for documentation and testing rigor | Whole team led by PM and safety leads | Systems and PM plus Test, Operations, and Safety | [Open template](../Phase%20Deliverables/Pre-A/Risk%20Classification%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Risk%20Classification%20Template.md) |
+| [ ] | [Initial Technical Risk Register](../Phase%20Deliverables/Pre-A/Initial%20Technical%20Risk%20Register%20Template.md) | Early technical risks are written clearly, owned, and tied to triggers, mitigations, and fallback logic | Whole team | Systems and PM with IPT risk owners | [Open template](../Phase%20Deliverables/Pre-A/Initial%20Technical%20Risk%20Register%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Initial%20Technical%20Risk%20Register%20Template.md) |
+| [ ] | [Team Roles and Facilities Plan](../Phase%20Deliverables/Pre-A/Team%20Roles%20and%20Facilities%20Template.md) | The team knows what skills, labs, tooling, mentors, and training are required to move forward | Whole team led by PM | PM plus all IPT leads | [Open template](../Phase%20Deliverables/Pre-A/Team%20Roles%20and%20Facilities%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Team%20Roles%20and%20Facilities%20Template.md) |
+| [ ] | [Preliminary SEMP](../Phase%20Deliverables/Pre-A/Preliminary%20SEMP%20Template.md) | The team has a lightweight technical management plan covering reviews, baselines, data, interfaces, and risk handling | Whole team led by Systems and PM | Systems and PM | [Open template](../Phase%20Deliverables/Pre-A/Preliminary%20SEMP%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Preliminary%20SEMP%20Template.md) |
+| [ ] | [Initial TRA](../Phase%20Deliverables/Pre-A/Technology%20Readiness%20Assessment%20Template.md) | Critical technologies have current readiness estimates backed by evidence and gap descriptions | Whole team | Systems and PM with relevant IPTs | [Open template](../Phase%20Deliverables/Pre-A/Technology%20Readiness%20Assessment%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Technology%20Readiness%20Assessment%20Template.md) |
+| [ ] | [Technology Development Plan](../Phase%20Deliverables/Pre-A/Technology%20Development%20Plan%20Template.md) | Immature technologies have milestones, metrics, fallback paths, and descopes defined | Whole team | Owning IPTs with Systems and PM | [Open template](../Phase%20Deliverables/Pre-A/Technology%20Development%20Plan%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Technology%20Development%20Plan%20Template.md) |
+| [ ] | [Preliminary V and V Approach](../Phase%20Deliverables/Pre-A/Preliminary%20Verification%20and%20Validation%20Approach%20Template.md) | Early prototype, model, analysis, and demo strategy exists for proving the concept is feasible | Whole team | Test, Operations, and Safety plus Systems | [Open template](../Phase%20Deliverables/Pre-A/Preliminary%20Verification%20and%20Validation%20Approach%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Preliminary%20Verification%20and%20Validation%20Approach%20Template.md) |
+| [ ] | [Proposal Package](../Phase%20Deliverables/Pre-A/Proposal%20Package%20Template.md) | Mission justification, preferred concept, ROM cost and schedule, WBS, descope options, and request to proceed are assembled | Whole team led by Systems and PM | Systems and PM integrates IPT inputs | [Open template](../Phase%20Deliverables/Pre-A/Proposal%20Package%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/Proposal%20Package%20Template.md) |
+| [ ] | [MCR Readiness Package](../Phase%20Deliverables/Pre-A/MCR%20Readiness%20Package%20Template.md) | Review scope, input set, briefing outline, open issues, and approval path are ready for a concept review | Whole team led by Systems and PM | Systems and PM | [Open template](../Phase%20Deliverables/Pre-A/MCR%20Readiness%20Package%20Template.md) | [Open example](../Phase%20Deliverables%20Examples/Pre-A/MCR%20Readiness%20Package%20Template.md) |
+
+## Minimum review questions before moving on
+| Check | Question |
+| --- | --- |
+| [ ] | Do the stakeholders, mission need, and success criteria still describe the same problem? |
+| [ ] | Is there one preferred concept that is better justified than the alternatives? |
+| [ ] | Are the biggest technical risks and immature technologies visible, owned, and actionable? |
+| [ ] | Can the team explain how the robot will operate in both nominal and off-nominal competition scenarios? |
+| [ ] | Is the planned team structure sufficient to execute the next phase without hidden staffing or facility gaps? |
+| [ ] | Is there enough objective evidence to justify spending more time and money on the chosen concept? |
+
+## Handoff note
+Anything marked preliminary here should be matured and baselined in Phase A. Systems and PM should keep configuration control of the baselines even after detailed authorship splits across IPTs. Use [Phase A Checklist](Phase%20A%20Checklist.md) when the team is ready to lock requirements, architecture, and review packages.
