@@ -18,4 +18,4 @@ This folder contains the first-pass Phase B deliverable templates tailored for a
 13. PDR Readiness Package
 
 ## Usage rule
-Use these as working preliminary-design artifacts, not as heavyweight NASA compliance packages. For a student team, the goal is to prove that the subsystem designs fit together into a buildable rover and that detailed design can proceed without reopening the whole architecture.
+These are the governing preliminary-design documents for Phase B. Each subsystem spec, ICD, and VCM entry is a controlled artifact; changes after the PDR baseline SHALL go through the configuration change process. The goal is to demonstrate that subsystem designs fit together into a buildable rover without hidden interface conflicts. Refer to [context/phase_b_deliverables_source_map.md](../../context/phase_b_deliverables_source_map.md) for the handbook basis of each deliverable.

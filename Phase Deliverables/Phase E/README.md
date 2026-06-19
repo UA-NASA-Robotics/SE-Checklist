@@ -21,4 +21,4 @@ This folder contains the first-pass Phase E deliverable templates tailored for a
 16. Phase E Lessons Learned Log
 
 ## Usage rule
-Use these as working operations and sustainment artifacts, not as heavyweight NASA compliance packages. For a student team, the goal is to keep the as-operated rover, support posture, anomalies, upgrades, and mission results visible while the season is active and before closeout starts.
+These are the governing operations and sustainment documents for Phase E. All configuration changes to the as-operated rover SHALL be captured in the Operational Configuration Change Log with documented approval. Anomalies SHALL be entered in the Problem and Failure Report Log before the next competition run. Undocumented tribal knowledge is not acceptable as a substitute for these records. Refer to [context/phase_e_deliverables_source_map.md](../../context/phase_e_deliverables_source_map.md) for the handbook basis of each deliverable.

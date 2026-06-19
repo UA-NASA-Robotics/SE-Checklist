@@ -19,4 +19,4 @@ This folder contains the first-pass Phase C deliverable templates tailored for a
 14. SIR Readiness Package
 
 ## Usage rule
-Use these as working detailed-design and build-release artifacts, not as heavyweight NASA compliance packages. For a student team, the goal is to lock the product baseline tightly enough that fabrication, code release, and integration can proceed without confusion about what the rover actually is.
+These are the governing detailed-design and build-release documents for Phase C. The product baseline, once released, is a controlled artifact. No fabrication, code release, or assembly SHALL begin against an unreleased or unapproved item. All interface changes from the PDR baseline must be approved before the affected ICDs are updated. Refer to [context/phase_c_deliverables_source_map.md](../../context/phase_c_deliverables_source_map.md) for the handbook basis of each deliverable.

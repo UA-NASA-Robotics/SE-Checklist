@@ -16,4 +16,4 @@ This folder contains the first-pass Phase A deliverable templates tailored for a
 11. MDR or SDR Readiness Package
 
 ## Usage rule
-Use these as working baselines, not as heavyweight NASA compliance artifacts. For a student team, the goal is to freeze the important system-level decisions early enough that Phase B preliminary design is not built on moving targets.
+These are the governing baseline documents for Phase A. Freeze the important system-level decisions early enough that Phase B preliminary design starts from a stable foundation. Baseline documents placed under configuration control SHALL only be changed through the change control process in the active SEMP. Refer to [context/phase_a_deliverables_source_map.md](../../context/phase_a_deliverables_source_map.md) for the handbook basis of each deliverable.

@@ -1,7 +1,7 @@
 # Preliminary SEMP Example
 
 ## Use
-Create a lightweight Systems Engineering Management Plan for how the team will manage technical work in Pre-A and Phase A.
+Create the Systems Engineering Management Plan that governs how the team manages technical work in Pre-A and Phase A. This document is the team's authority for technical planning, review strategy, configuration management approach, and risk handling. It must be written with enough specificity that a reviewer can determine whether the team is following it.
 
 ## Ownership
 | Phase | Primary owner |

@@ -21,4 +21,4 @@ This folder contains the first-pass Phase D deliverable templates tailored for a
 16. Lessons Learned Log
 
 ## Usage rule
-Use these as working assembly, integration, test, and field-readiness artifacts, not as heavyweight NASA compliance packages. For a student team, the goal is to control what was actually built, prove it works, train the operators, and make the final go or no-go decisions visible before competition operations.
+These are the governing integration, verification, and field-readiness documents for Phase D. The as-built configuration is a controlled artifact; deviations from the product baseline SHALL be dispositioned through the Discrepancy, Waiver, and Rework Log with documented approval authority. No competition operations begin without ORR and FRR or MRR gate closure. Refer to [context/phase_d_deliverables_source_map.md](../../context/phase_d_deliverables_source_map.md) for the handbook basis of each deliverable.

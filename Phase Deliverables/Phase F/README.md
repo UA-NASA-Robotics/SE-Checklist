@@ -14,4 +14,4 @@ This folder contains the first-pass Phase F deliverable templates tailored for a
 9. DRR Readiness Package
 
 ## Usage rule
-Use these as working closeout artifacts, not as heavyweight Agency compliance packages. For a student team, the goal is to leave a clean, usable record of what the rover became at the end of the season, what data and knowledge were preserved, and what the next cohort can safely inherit.
+These are the governing closeout documents for Phase F. Phase F SHALL be executed before the team disperses for the summer. The Next Cohort Handoff and Reuse Plan and Data Archive package are the minimum acceptable products for closing a project year — without them the next cohort loses institutional knowledge that cannot be recovered. Refer to [context/phase_f_deliverables_source_map.md](../../context/phase_f_deliverables_source_map.md) for the handbook basis of each deliverable.

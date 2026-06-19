@@ -16,4 +16,4 @@ This folder contains the first-pass Pre-Phase A deliverable templates tailored f
 11. MCR Readiness Package
 
 ## Usage rule
-Use these as working templates, not as fixed NASA compliance forms. For a student team, the right goal is disciplined decision-making with traceability, not paperwork for its own sake.
+These are the governing templates for Pre-A work. Complete each section with specific, evidence-backed content — the goal is disciplined decision-making with full traceability. Blank sections and unowned TBDs are not acceptable at the MCR gate. Refer to [context/pre_a_deliverables_source_map.md](../../context/pre_a_deliverables_source_map.md) for the handbook basis of each deliverable.

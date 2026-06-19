@@ -1,6 +1,8 @@
 # NASA Systems Engineering Workspace
 
-This workspace turns the NASA systems engineering handbook guidance in this repo into a lightweight working set for a student project. The handbook source stays at the root, the Lunabotics guidebook source for competition-specific realism also stays at the root, distilled references live in `context/`, phase entry and exit checks live in `Checklists/`, and working templates live in `Phase Deliverables/`.
+This is the authoritative systems engineering documentation package for the UA NASA Robotics Lunabotics team. It adapts the NASA Systems Engineering Handbook life-cycle structure to the Lunabotics competition calendar. The NASA handbook and Lunabotics guidebook source files stay at the root. Traceability references and phase-specific source maps live in `context/`. Phase entry and exit checks live in `Checklists/`. Controlled templates live in `Phase Deliverables/`. Filled examples live in `Phase Deliverables Examples/`.
+
+All team members SHALL use the checklists and templates in this repo as the governing documents for their phase work. Changes to baselines must follow the configuration control rules documented in the active SEMP.
 
 ## Process References
 1. Read [nasa_systems_engineering_handbook_0.md](nasa_systems_engineering_handbook_0.md) for the primary source material.
@@ -16,7 +18,9 @@ This workspace turns the NASA systems engineering handbook guidance in this repo
 11. After operations conclude, move into [Checklists/Phase F Checklist.md](Checklists/Phase%20F%20Checklist.md) and [Phase Deliverables/Phase F/README.md](Phase%20Deliverables/Phase%20F/README.md) to manage archival, storage or teardown, final reporting baseline, and closeout review readiness.
 
 ## School-year roadmap
-Use this as the at-a-glance plan for an August to early May team year. It assumes Pre-A through Phase B are largely closed before winter break so spring can be used for build, integration, readiness, and operations. The fuller month-by-month version lives in [context/school_year_se_timeline.md](context/school_year_se_timeline.md).
+Use this as the at-a-glance plan for an August to early May academic year. It assumes Pre-A through Phase B are closed before winter break so spring can be used for build, integration, readiness, and operations. The month-by-month version with activity details, gate criteria, and competition submission deadlines lives in [context/school_year_se_timeline.md](context/school_year_se_timeline.md).
+
+**Note on dates**: The Gantt chart below is projected for the 2026-2027 academic year and the corresponding Lunabotics competition season. Confirm actual competition event dates and submission deadlines against the current Lunabotics Guidebook when it is released each year. The source file in this repo (`draft-lunabotics-word-clean-versions-no-formatting-9-5-25.md`) covers the 2025-2026 season and is retained as the source of structural and scoring guidance until the 2026-2027 guidebook is available.
 
 ```mermaid
 gantt
