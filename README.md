@@ -4,18 +4,6 @@ This is the authoritative systems engineering documentation package for the UA N
 
 All team members SHALL use the checklists and templates in this repo as the governing documents for their phase work. Changes to baselines must follow the configuration control rules documented in the active SEMP.
 
-## Process References
-1. Read [nasa_systems_engineering_handbook_0.md](nasa_systems_engineering_handbook_0.md) for the primary source material.
-2. Use [context/nasa_se_phase_map.md](context/nasa_se_phase_map.md), [context/school_year_se_timeline.md](context/school_year_se_timeline.md), and [context/pre_a_deliverables_source_map.md](context/pre_a_deliverables_source_map.md) to understand how the handbook was mapped into this package and compressed into a student school year.
-3. Work through [Checklists/Phase Pre-A Checklist.md](Checklists/Phase%20Pre-A%20Checklist.md) to assess whether the project is ready to leave Pre-A.
-4. Draft artifacts from [Phase Deliverables/Pre-A/README.md](Phase%20Deliverables/Pre-A/README.md) and the linked templates in that folder.
-5. Once the concept is selected and the Pre-A package is approved, move into [Checklists/Phase A Checklist.md](Checklists/Phase%20A%20Checklist.md) and the [Phase Deliverables/Phase A/README.md](Phase%20Deliverables/Phase%20A/README.md) package.
-6. After the Phase A gate, use [Checklists/Phase B Checklist.md](Checklists/Phase%20B%20Checklist.md) and [Phase Deliverables/Phase B/README.md](Phase%20Deliverables/Phase%20B/README.md) to manage preliminary design and PDR readiness.
-7. Use [Phase Deliverables Examples/README.md](Phase%20Deliverables%20Examples/README.md) when you want filled example documents that mirror the template structure and already carry the Lunabotics guidebook context.
-8. After PDR, move into [Checklists/Phase C Checklist.md](Checklists/Phase%20C%20Checklist.md) and [Phase Deliverables/Phase C/README.md](Phase%20Deliverables/Phase%20C/README.md) to manage detailed design, fabrication readiness, CDR, PRR-if-needed evidence, and SIR entry.
-9. After SIR, move into [Checklists/Phase D Checklist.md](Checklists/Phase%20D%20Checklist.md) and [Phase Deliverables/Phase D/README.md](Phase%20Deliverables/Phase%20D/README.md) to manage assembly, integration, test execution, and operational readiness.
-10. After FRR or MRR style readiness, move into [Checklists/Phase E Checklist.md](Checklists/Phase%20E%20Checklist.md) and [Phase Deliverables/Phase E/README.md](Phase%20Deliverables/Phase%20E/README.md) to manage operations, sustainment, anomaly response, and bounded in-season upgrades.
-11. After operations conclude, move into [Checklists/Phase F Checklist.md](Checklists/Phase%20F%20Checklist.md) and [Phase Deliverables/Phase F/README.md](Phase%20Deliverables/Phase%20F/README.md) to manage archival, storage or teardown, final reporting baseline, and closeout review readiness.
 
 ## School-year roadmap
 Use this as the at-a-glance plan for an August to early May academic year. It assumes Pre-A through Phase B are closed before winter break so spring can be used for build, integration, readiness, and operations. The month-by-month version with activity details, gate criteria, and competition submission deadlines lives in [context/school_year_se_timeline.md](context/school_year_se_timeline.md).
@@ -29,8 +17,8 @@ gantt
 	axisFormat  %b
 
 	section Fall
-	Pre-A and MCR                :prea, 2026-08-17, 2026-09-04
-	Phase A and SRR or MDR or SDR:pha, 2026-09-07, 2026-10-16
+	Pre-A and MCR                :prea, 2026-08-17, 2026-09-18
+	Phase A and SRR or MDR or SDR:pha, 2026-09-21, 2026-10-16
 	Phase B and PDR              :phb, 2026-10-19, 2026-12-04
 
 	section Spring
