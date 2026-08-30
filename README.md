@@ -36,6 +36,21 @@ gantt
 	ORR                          :milestone, orr, 2027-03-26, 1d
 	FRR or MRR                   :milestone, frr, 2027-04-16, 1d
 	Ops complete and DRR-ready   :milestone, drr, 2027-05-07, 1d
+
+	section Deliverables
+	Project Management Plan Due                :milestone, pmp, 2026-09-29, 1d
+	Statement of Support – Institution         :milestone, support_inst, 2026-09-29, 1d
+	Statement of Support – Faculty             :milestone, support_fac, 2026-09-29, 1d
+	Statement of Rights of Use                 :milestone, rights_use, 2026-09-29, 1d
+	Preliminary Design Review Report Due       :milestone, pdr_report, 2026-11-20, 1d
+	Team Selections Announced                  :milestone, team_select, 2026-12-14, 1d
+	Student and Faculty Registration Due       :milestone, reg, 2027-01-15, 1d
+	NASA Media Release Due                     :milestone, media_release, 2027-01-15, 1d
+	KSC Waste Management Overview Due          :milestone, waste_overview, 2027-01-15, 1d
+	Systems Engineering Paper Due              :milestone, se_paper, 2027-04-08, 1d
+	Robot Data Report Due                      :milestone, robot_data, 2027-04-29, 1d
+	Proof of Life Review Due                   :milestone, proof_life, 2027-04-29, 1d
+	Practice Runs at KSC                       :milestone, practice_runs, 2027-05-20, 2d
 ```
 
 ## IPT ownership handoff
